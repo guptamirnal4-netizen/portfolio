@@ -196,3 +196,6 @@ img.avatar { box-shadow: 0 2px 8px rgba(0,0,0,.15); }
   .mini-cover.pharma { background: linear-gradient(135deg, #261d33, #30243f); }
   .mini-cover.pharma span { color: #c9a8f0; }
 }
+
+/* project demo video */
+video.demo { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: #0d0f13; border-bottom: 1px solid var(--line); }

@@ -129,9 +129,12 @@
     </div>
     <div class="grid2">
       <article class="card mini" id="atlas">
-        <div class="mini-cover atlas" aria-hidden="true"><span>Bhoomi portal → FastAPI → Atlas</span></div>
+        <video class="demo" controls preload="none" playsinline poster="img/atlas-poster.jpg" width="1280" height="720" aria-label="Atlas demo: a 3 minute 48 second walkthrough with voiceover and captions">
+          <source src="video/atlas-demo.mp4" type="video/mp4">
+          <a href="video/atlas-demo.mp4">Watch the Atlas demo video</a>
+        </video>
         <div class="mini-body">
-          <p class="eyebrow">Full-stack data product · Nov 2026</p>
+          <p class="eyebrow">Full-stack data product · Nov 2026 · 3:48 demo with voiceover</p>
           <h3>Atlas: Karnataka Land Records</h3>
           <p>Atlas is one dashboard for Karnataka land records. It looks up ownership (RTC), legal history (Mutation) and loan charges from the state's live Bhoomi portal, combines them into a property report you can export to Excel, CSV or PDF, and has a Monitor page that tracks success rates, fetch cost and portal reliability for each district. The frontend is Next.js and TypeScript on Vercel, and the backend is a FastAPI service with MongoDB. The portal needs slow, multi-step sessions, so the scraper runs as its own service instead of a serverless function, the API key stays server-side, and a portal failure is never shown to the user as "no records".</p>
           <div class="links-row">
