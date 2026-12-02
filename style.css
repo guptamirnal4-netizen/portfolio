@@ -187,3 +187,15 @@ footer { text-align: center; color: var(--muted); font-size: 13px; padding: 28px
 /* profile photo */
 img.avatar, img.dot { object-fit: cover; background: var(--blue-soft); }
 img.avatar { box-shadow: 0 2px 8px rgba(0,0,0,.15); }
+
+/* covers for projects without a screenshot */
+.mini-cover.atlas { background: linear-gradient(135deg, #e7f3ec, #d4ead9); }
+.mini-cover.atlas span { color: #057642; }
+.mini-cover.pharma { background: linear-gradient(135deg, #f3ecfb, #e6dcf5); }
+.mini-cover.pharma span { color: #6b3fa0; }
+@media (prefers-color-scheme: dark) {
+  .mini-cover.atlas { background: linear-gradient(135deg, #16291f, #1c3426); }
+  .mini-cover.atlas span { color: #7fd1a2; }
+  .mini-cover.pharma { background: linear-gradient(135deg, #261d33, #30243f); }
+  .mini-cover.pharma span { color: #c9a8f0; }
+}

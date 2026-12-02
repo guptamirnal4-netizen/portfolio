@@ -42,7 +42,7 @@
         <div>
           <h1>Mirnal Gupta</h1>
           <p class="headline">AI Engineer. I build AI agents and ship them live.</p>
-          <p class="meta">BITS Pilani · B.E. Chemical Engineering, Minor in Finance · 2026</p>
+          <p class="meta">BITS Pilani · Class of 2026</p>
         </div>
         <div class="actions">
           <a class="btn primary" href="mailto:email.mirnal.gupta@gmail.com">Email me</a>
@@ -128,6 +128,29 @@
       <h2 id="more-h">More work</h2>
     </div>
     <div class="grid2">
+      <article class="card mini" id="atlas">
+        <div class="mini-cover atlas" aria-hidden="true"><span>Bhoomi portal → FastAPI → Atlas</span></div>
+        <div class="mini-body">
+          <p class="eyebrow">Full-stack data product · Nov 2026</p>
+          <h3>Atlas: Karnataka Land Records</h3>
+          <p>Atlas is one dashboard for Karnataka land records. It looks up ownership (RTC), legal history (Mutation) and loan charges from the state's live Bhoomi portal, combines them into a property report you can export to Excel, CSV or PDF, and has a Monitor page that tracks success rates, fetch cost and portal reliability for each district. The frontend is Next.js and TypeScript on Vercel, and the backend is a FastAPI service with MongoDB. The portal needs slow, multi-step sessions, so the scraper runs as its own service instead of a serverless function, the API key stays server-side, and a portal failure is never shown to the user as "no records".</p>
+          <div class="links-row">
+            <a href="https://github.com/guptamirnal4-netizen/atlas-land-records" target="_blank" rel="noopener">Frontend code ↗</a>
+            <a href="https://github.com/guptamirnal4-netizen/bhoomimonitor" target="_blank" rel="noopener">Backend code ↗</a>
+          </div>
+        </div>
+      </article>
+      <article class="card mini" id="pharmabot">
+        <div class="mini-cover pharma" aria-hidden="true"><span>Ask your PDF, see the source page</span></div>
+        <div class="mini-body">
+          <p class="eyebrow">Personal RAG project · Jun 2026</p>
+          <h3>PharmaBot: Document Q&amp;A</h3>
+          <p>A personal project, separate from the production assistant I built at Apollo 24|7. You upload a pharmaceutical document such as an annual report or a drug handbook, ask a question in plain English, and get an answer backed by the exact excerpts it used, with the page numbers shown. It's built with LangChain, Google Gemini for the answers, ChromaDB for vector search, PyPDF for loading and Streamlit for the interface.</p>
+          <div class="links-row">
+            <a href="https://github.com/f20221354/pharmabot" target="_blank" rel="noopener">Code ↗</a>
+          </div>
+        </div>
+      </article>
       <article class="card mini">
         <img class="thumb" src="img/mosaic-audit.jpg" width="1120" height="560" alt="The invoice audit dashboard showing total recoverable overcharge and findings by category" loading="lazy">
         <div class="mini-body">
@@ -212,7 +235,7 @@
       <article class="role">
         <div class="logo edu" aria-hidden="true">B</div>
         <div>
-          <h3>B.E. Chemical Engineering, Minor in Finance</h3>
+          <h3>Bachelor of Engineering (B.E.)</h3>
           <p class="org">BITS Pilani, Pilani Campus</p>
           <p class="when">2022 – 2026</p>
         </div>
