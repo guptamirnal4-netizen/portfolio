@@ -199,3 +199,4 @@ img.avatar { box-shadow: 0 2px 8px rgba(0,0,0,.15); }
 
 /* project demo video */
 video.demo { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: #0d0f13; border-bottom: 1px solid var(--line); }
+a.mini-cover { position: relative; text-decoration: none; }

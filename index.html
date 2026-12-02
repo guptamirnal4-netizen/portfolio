@@ -144,12 +144,13 @@
         </div>
       </article>
       <article class="card mini" id="pharmabot">
-        <div class="mini-cover pharma" aria-hidden="true"><span>Ask the report, see the source page</span></div>
+        <a class="mini-cover pharma" href="https://pharmabot-mirnal.vercel.app/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><span>Ask the report, see the source page</span><span class="badge">Live · try it</span></a>
         <div class="mini-body">
           <p class="eyebrow">Personal RAG project · Jun 2026</p>
           <h3>PharmaBot: Document Q&amp;A</h3>
-          <p>A personal project, separate from the production assistant I built at Apollo 24|7. PharmaBot answers plain-English questions about a pharmaceutical company's annual report and shows the exact pages and excerpts each answer came from. The report is split into 1,000-character chunks, embedded with nomic-embed-text through Ollama and stored in ChromaDB; for each question the top 4 chunks go to Gemini 2.5 Flash with an instruction to answer only from that context, and to say so when the answer isn't in the document. The chat interface is built with Streamlit.</p>
+          <p>A personal project, separate from the production assistant I built at Apollo 24|7. PharmaBot answers plain-English questions about a pharmaceutical company's annual report and shows the exact pages and excerpts each answer came from. The report is split into 1,000-character chunks, embedded with nomic-embed-text through Ollama and stored in ChromaDB; for each question the top 4 chunks go to Gemini 2.5 Flash with an instruction to answer only from that context, and to say so when the answer isn't in the document. The original chat interface is built with Streamlit. For the live version I rebuilt it to run on Vercel: a server route ranks the report with BM25 keyword search, passes the top passages to Gemini, and returns the answer with its source pages, so the API key never reaches the browser.</p>
           <div class="links-row">
+            <a href="https://pharmabot-mirnal.vercel.app/" target="_blank" rel="noopener">Try it live ↗</a>
             <a href="https://github.com/f20221354/pharmabot" target="_blank" rel="noopener">Code ↗</a>
           </div>
         </div>
