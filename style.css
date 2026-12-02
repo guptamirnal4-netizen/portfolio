@@ -183,3 +183,7 @@ footer { text-align: center; color: var(--muted); font-size: 13px; padding: 28px
   .role { grid-template-columns: 40px 1fr; gap: 12px; }
   .logo { width: 40px; height: 40px; font-size: 16px; }
 }
+
+/* profile photo */
+img.avatar, img.dot { object-fit: cover; background: var(--blue-soft); }
+img.avatar { box-shadow: 0 2px 8px rgba(0,0,0,.15); }
