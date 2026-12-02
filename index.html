@@ -144,11 +144,11 @@
         </div>
       </article>
       <article class="card mini" id="pharmabot">
-        <div class="mini-cover pharma" aria-hidden="true"><span>Ask your PDF, see the source page</span></div>
+        <div class="mini-cover pharma" aria-hidden="true"><span>Ask the report, see the source page</span></div>
         <div class="mini-body">
           <p class="eyebrow">Personal RAG project · Jun 2026</p>
           <h3>PharmaBot: Document Q&amp;A</h3>
-          <p>A personal project, separate from the production assistant I built at Apollo 24|7. You upload a pharmaceutical document such as an annual report or a drug handbook, ask a question in plain English, and get an answer backed by the exact excerpts it used, with the page numbers shown. It's built with LangChain, Google Gemini for the answers, ChromaDB for vector search, PyPDF for loading and Streamlit for the interface.</p>
+          <p>A personal project, separate from the production assistant I built at Apollo 24|7. PharmaBot answers plain-English questions about a pharmaceutical company's annual report and shows the exact pages and excerpts each answer came from. The report is split into 1,000-character chunks, embedded with nomic-embed-text through Ollama and stored in ChromaDB; for each question the top 4 chunks go to Gemini 2.5 Flash with an instruction to answer only from that context, and to say so when the answer isn't in the document. The chat interface is built with Streamlit.</p>
           <div class="links-row">
             <a href="https://github.com/f20221354/pharmabot" target="_blank" rel="noopener">Code ↗</a>
           </div>
