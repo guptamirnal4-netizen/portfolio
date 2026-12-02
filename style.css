@@ -81,10 +81,7 @@ section { padding-top: 40px; }
 
 /* profile */
 .profile { overflow: hidden; padding-top: 0; }
-.banner { height: 150px; background:
-  radial-gradient(circle at 85% 30%, rgba(255,255,255,.22) 0 60px, transparent 61px),
-  radial-gradient(circle at 70% 120%, rgba(255,255,255,.14) 0 120px, transparent 121px),
-  linear-gradient(120deg, #004182 0%, #0a66c2 55%, #378fe9 100%); }
+.banner { height: 170px; background: #0a66c2 url("img/banner.svg") right center / cover no-repeat; }
 .profile-body { padding: 0 28px 28px; }
 .avatar { width: 132px; height: 132px; border-radius: 50%; margin-top: -72px; border: 4px solid var(--card); background: linear-gradient(140deg, #0a66c2, #004182); color: #fff; display: grid; place-items: center; font-size: 44px; font-weight: 700; letter-spacing: 1px; }
 .profile-row { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px 24px; flex-wrap: wrap; margin-top: 10px; }
@@ -171,7 +168,7 @@ footer { text-align: center; color: var(--muted); font-size: 13px; padding: 28px
   section { padding-top: 32px; }
   .nav-in { padding: 8px 12px; }
   .nav nav a { padding: 5px 9px; font-size: 13.5px; }
-  .banner { height: 96px; }
+  .banner { height: 110px; }
   .avatar { width: 96px; height: 96px; margin-top: -52px; font-size: 32px; }
   .profile-body { padding: 0 18px 22px; }
   .headline { font-size: 17px; }
