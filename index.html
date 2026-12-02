@@ -9,60 +9,48 @@
 <meta property="og:description" content="AI agents, RAG systems and full-stack products, shipped live.">
 <meta property="og:image" content="https://mirnal-gupta.vercel.app/img/play-with-bitsians.jpg">
 <meta name="color-scheme" content="light dark">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%232f4fd8'/><text x='16' y='22' font-size='15' font-family='Georgia' font-weight='700' text-anchor='middle' fill='white'>MG</text></svg>">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='16' fill='%230a66c2'/><text x='16' y='21' font-size='13' font-family='Arial' font-weight='700' text-anchor='middle' fill='white'>MG</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="nav">
-  <a class="brand" href="#top">Mirnal Gupta</a>
-  <nav aria-label="Sections">
-    <a href="#agents">AI agents</a>
-    <a href="#work">Work</a>
-    <a href="#experience">Experience</a>
-    <a href="#skills">Skills</a>
-    <a href="#contact">Contact</a>
-  </nav>
+  <div class="nav-in">
+    <a class="brand" href="#top"><span class="dot" aria-hidden="true">MG</span>Mirnal Gupta</a>
+    <nav aria-label="Sections">
+      <a href="#work">Work</a>
+      <a href="#agents">AI agents</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
 </header>
 
 <main id="main">
-  <!-- INTRO -->
-  <section id="top" class="hero">
-    <p class="label">AI Engineer · BITS Pilani '26</p>
-    <h1>I build AI agents and ship them&nbsp;live.</h1>
-    <p class="lead">I'm Mirnal. At Apollo 24|7 I built a RAG assistant and a LangGraph agent for the data and research teams. On my own I've shipped a 12-player multiplayer game and a social fitness app that you can open right now.</p>
-    <ul class="links" aria-label="Profiles and contact">
-      <li><a href="https://github.com/f20221354" target="_blank" rel="noopener">GitHub</a></li>
-      <li><a href="https://www.linkedin.com/in/mirnal-gupta-274062362" target="_blank" rel="noopener">LinkedIn</a></li>
-      <li><a href="mailto:email.mirnal.gupta@gmail.com">email.mirnal.gupta@gmail.com</a></li>
-    </ul>
-  </section>
 
-  <!-- EVIDENCE FOR THE HEADLINE -->
-  <section id="agents" aria-labelledby="agents-h">
-    <div class="sec-head">
-      <h2 id="agents-h">AI agents at Apollo 24|7</h2>
-      <p class="label">Data Scientist Intern · Jul – Oct 2026 · internal tools, no public demo</p>
-    </div>
-    <div class="agents">
-      <article class="agent">
-        <p class="kind">Production RAG assistant</p>
-        <h3>PharmaBot</h3>
-        <p>A Slack assistant for the nutraceutical and pharmaceutical research team. It answers questions from the team's research documents, and it reads a live BigQuery status table so anyone in the channel can get a project's latest status and next steps, even when the owner is away.</p>
-        <p class="how"><b>How:</b> retrieval with LangChain over an AWS OpenSearch k-NN vector index, with prompt engineering to cut hallucinations. Slack is the interface, so the team didn't need a new app.</p>
-        <ul class="chips" aria-label="Stack"><li>LangChain</li><li>AWS OpenSearch k-NN</li><li>Embeddings</li><li>BigQuery</li><li>Slack</li></ul>
-      </article>
-      <article class="agent">
-        <p class="kind">Tool-calling agent</p>
-        <h3>Funnel questions in plain English</h3>
-        <p>A LangGraph agent that answers natural-language questions on the BigQuery funnel data, replacing manual SQL.</p>
-        <p class="how"><b>How:</b> LangGraph for the agent loop and LangChain tool-calling to query BigQuery.</p>
-        <ul class="chips" aria-label="Stack"><li>LangGraph</li><li>LangChain tool-calling</li><li>BigQuery</li></ul>
-      </article>
+  <!-- PROFILE -->
+  <section id="top" class="profile card" aria-label="Introduction">
+    <div class="banner" aria-hidden="true"></div>
+    <div class="profile-body">
+      <div class="avatar" aria-hidden="true">MG</div>
+      <div class="profile-row">
+        <div>
+          <h1>Mirnal Gupta</h1>
+          <p class="headline">AI Engineer. I build AI agents and ship them live.</p>
+          <p class="meta">BITS Pilani · B.E. Chemical Engineering, Minor in Finance · 2026</p>
+        </div>
+        <div class="actions">
+          <a class="btn primary" href="mailto:email.mirnal.gupta@gmail.com">Email me</a>
+          <a class="btn" href="https://www.linkedin.com/in/mirnal-gupta-274062362" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn" href="https://github.com/f20221354" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+      <p class="about">I build AI systems and the products around them. At Apollo 24|7 I built a production RAG assistant and a LangGraph agent for the data and research teams. On my own I've shipped a 12-player multiplayer game and a social fitness app, both live on the web and open to anyone. Scroll down to try them, or jump straight to the <a href="#agents">AI agent work</a>.</p>
     </div>
   </section>
 
@@ -70,83 +58,66 @@
   <section id="work" aria-labelledby="work-h">
     <div class="sec-head">
       <h2 id="work-h">Featured projects</h2>
-      <p class="label">Live on the web, code on GitHub</p>
+      <p class="sec-sub">Live on the web, with the code on GitHub.</p>
     </div>
 
-    <article class="project" id="play-with-bitsians">
+    <article class="project card" id="play-with-bitsians">
       <a class="shot" href="https://play-with-bitsians.vercel.app/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
-        <img src="img/play-with-bitsians.jpg" width="1920" height="1080" alt="" loading="lazy">
+        <img src="img/play-with-bitsians.jpg" width="1920" height="1000" alt="" loading="lazy">
+        <span class="badge">Live · play in your browser</span>
       </a>
-      <div class="body">
-        <div class="col">
-        <p class="label">Multiplayer 3D game · Oct – Nov 2026</p>
-        <h3>Play with BITSians</h3>
-        <div class="actions">
-          <a class="btn primary" href="https://play-with-bitsians.vercel.app/" target="_blank" rel="noopener">Play live <span aria-hidden="true">↗</span></a>
-          <a class="btn" href="https://drive.google.com/file/d/1vNMKA3P5Ez7yj-dXmoqhr6oNy0DlR8Be/view?usp=sharing" target="_blank" rel="noopener">Watch trailer <span aria-hidden="true">↗</span></a>
-          <a class="btn ghost" href="https://github.com/f20221354/play-with-bitsians" target="_blank" rel="noopener">Code</a>
+      <div class="p-body">
+        <div class="p-head">
+          <div>
+            <p class="eyebrow">Multiplayer 3D game · Oct – Nov 2026</p>
+            <h3>Play with BITSians</h3>
+          </div>
+          <div class="actions">
+            <a class="btn primary" href="https://play-with-bitsians.vercel.app/" target="_blank" rel="noopener">Play live <span aria-hidden="true">↗</span></a>
+            <a class="btn" href="https://drive.google.com/file/d/1vNMKA3P5Ez7yj-dXmoqhr6oNy0DlR8Be/view?usp=sharing" target="_blank" rel="noopener">Watch trailer <span aria-hidden="true">↗</span></a>
+            <a class="btn quiet" href="https://github.com/f20221354/play-with-bitsians" target="_blank" rel="noopener">Code</a>
+          </div>
         </div>
-        <dl class="facts">
-          <div><dt>What it is</dt><dd>A paintball game for up to 12 players on a real-scale BITS Pilani campus, in the browser. Create a room, share a 5-character code, and talk to your team over voice. Alone? Play against bots.</dd></div>
-          <div><dt>What I built</dt><dd>The Three.js client, the Colyseus game server on Node.js, WebRTC team voice, and server-side bots that plan routes with A* over a 23K-node navigation mesh of the campus.</dd></div>
-        </dl>
+        <p>Play with BITSians is a paintball game for up to 12 players, set on a real-scale model of the BITS Pilani campus and played right in the browser. You create a room, share a 5-character code with friends, and talk to your team over built-in voice chat. If nobody is around, you can play against bots on Easy, Medium or Hard.</p>
+        <p>I built the Three.js client, the Colyseus game server on Node.js, the WebRTC team voice, and the server-side bots, which plan their routes with A* over a 23K-node navigation mesh of the campus.</p>
+        <div class="decision">
+          <p class="d-title">Decisions worth a look</p>
+          <p><b>The server decides every hit.</b> Browsers send only their inputs and the server simulates the match at 20 ticks a second, so nobody can cheat by editing their browser. The client predicts your own moves so the game still feels instant. <b>Two hosts, on purpose.</b> Vercel serves the site, but it can't hold a game connection open for a whole match, so the always-on WebSocket server runs on Render.</p>
         </div>
-        <div class="col">
-        <h4>Decisions worth a look</h4>
-        <ul class="decisions">
-          <li><b>The server decides every hit.</b> Browsers send only inputs, and the server simulates at 20 ticks a second, so nobody can cheat from their browser. The client predicts your own moves so it still feels instant.</li>
-          <li><b>Two hosts on purpose.</b> Vercel serves the site, but it can't hold a game connection open for a whole match, so the always-on WebSocket server runs on Render.</li>
-        </ul>
         <details>
           <summary>More detail: stack and testing</summary>
-          <ul>
-            <li><b>Frontend:</b> Three.js in plain JavaScript, no build step</li>
-            <li><b>Backend:</b> Colyseus 0.18 on Node.js 20, inputs at 30 Hz, state at 20 Hz</li>
-            <li><b>Voice:</b> WebRTC peer to peer; the server only relays the connection setup and never hears audio</li>
-            <li><b>Bots:</b> send the same inputs a browser does and only see opponents with a clear line of sight; Easy, Medium and Hard</li>
-            <li><b>Testing:</b> Playwright browser suites, Node unit tests and multiplayer server tests</li>
-          </ul>
-          <a class="more" href="https://github.com/f20221354/play-with-bitsians#readme" target="_blank" rel="noopener">Read the README <span aria-hidden="true">↗</span></a>
+          <p>The frontend is Three.js in plain JavaScript with no build step. The backend is Colyseus 0.18 on Node.js 20, taking player inputs at 30 Hz and sending state back at 20 Hz. Voice runs peer to peer over WebRTC, and the server only relays the connection setup, so it never hears any audio. Bots send exactly the inputs a browser would and only see opponents they have a clear line of sight to. The game is covered by Playwright browser suites, Node unit tests and multiplayer server tests. <a href="https://github.com/f20221354/play-with-bitsians#readme" target="_blank" rel="noopener">Read the full README ↗</a></p>
         </details>
-        </div>
       </div>
     </article>
 
-    <article class="project" id="togetherfit">
+    <article class="project card" id="togetherfit">
       <a class="shot" href="https://vitaos-jd8j.vercel.app/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
         <img src="img/togetherfit-ai-coach.jpg" width="1280" height="720" alt="" loading="lazy">
+        <span class="badge">Live · create a free account</span>
       </a>
-      <div class="body">
-        <div class="col">
-        <p class="label">Social fitness platform · Sept – Oct 2026</p>
-        <h3>TogetherFit</h3>
-        <div class="actions">
-          <a class="btn primary" href="https://vitaos-jd8j.vercel.app/" target="_blank" rel="noopener">Open app <span aria-hidden="true">↗</span></a>
-          <a class="btn" href="https://drive.google.com/file/d/12oGsqZFu-EWoep-mqEVbvs5y6XCIoTup/view?usp=sharing" target="_blank" rel="noopener">Watch demo <span aria-hidden="true">↗</span></a>
-          <a class="btn ghost" href="https://github.com/f20221354/togetherfit" target="_blank" rel="noopener">Code</a>
+      <div class="p-body">
+        <div class="p-head">
+          <div>
+            <p class="eyebrow">Social fitness platform · Sept – Oct 2026</p>
+            <h3>TogetherFit</h3>
+          </div>
+          <div class="actions">
+            <a class="btn primary" href="https://vitaos-jd8j.vercel.app/" target="_blank" rel="noopener">Open app <span aria-hidden="true">↗</span></a>
+            <a class="btn" href="https://drive.google.com/file/d/12oGsqZFu-EWoep-mqEVbvs5y6XCIoTup/view?usp=sharing" target="_blank" rel="noopener">Watch demo <span aria-hidden="true">↗</span></a>
+            <a class="btn quiet" href="https://github.com/f20221354/togetherfit" target="_blank" rel="noopener">Code</a>
+          </div>
         </div>
-        <dl class="facts">
-          <div><dt>What it is</dt><dd>A wellness app that finds you a workout partner nearby and helps you keep showing up: friend matching, real-time chat, group workouts, milestones, an AI Coach, and a posture and gaze guard.</dd></div>
-          <div><dt>What I built</dt><dd>A Next.js and TypeScript frontend, Next.js API routes with hashed passwords, session cookies and rate limits, and a Neon serverless PostgreSQL database.</dd></div>
-        </dl>
+        <p>TogetherFit is a wellness app that finds you a workout partner nearby and helps you keep showing up. It brings friend matching, real-time chat, group workouts, milestones, an AI Coach and a posture and gaze guard together in one dashboard.</p>
+        <p>I built the Next.js and TypeScript frontend, the Next.js API routes with hashed passwords, session cookies and rate limits, and the data layer on Neon serverless PostgreSQL.</p>
+        <div class="decision">
+          <p class="d-title">Decisions worth a look</p>
+          <p><b>Webcam ML stays on your device.</b> Posture and gaze tracking runs inside the browser with MediaPipe FaceLandmarker, so no video is ever uploaded. <b>Location is blurred by design.</b> Partner matching rounds your location to about 500 m and never stores or shows it exactly.</p>
         </div>
-        <div class="col">
-        <h4>Decisions worth a look</h4>
-        <ul class="decisions">
-          <li><b>Webcam ML stays on your device.</b> Posture and gaze tracking runs in the browser with MediaPipe FaceLandmarker, so no video is ever uploaded.</li>
-          <li><b>Location is blurred by design.</b> Partner matching rounds your location to about 500 m and never stores or shows it exactly.</li>
-        </ul>
         <details>
           <summary>More detail: stack and modules</summary>
-          <ul>
-            <li><b>Frontend:</b> Next.js, React, TypeScript, Tailwind CSS, Zustand</li>
-            <li><b>Backend:</b> Next.js API routes; chat delivery can run over polling, Ably, or Server-Sent Events backed by Postgres LISTEN/NOTIFY</li>
-            <li><b>Database:</b> Neon serverless PostgreSQL</li>
-            <li><b>Modules:</b> Connect, Move &amp; Coach, Sanctuary, Posture &amp; Gaze Guard, UrgeSurfer</li>
-          </ul>
-          <a class="more" href="https://github.com/f20221354/togetherfit#readme" target="_blank" rel="noopener">Read the README <span aria-hidden="true">↗</span></a>
+          <p>The frontend uses Next.js, React, TypeScript, Tailwind CSS and Zustand. The backend is a set of Next.js API routes, and chat delivery can run over polling, Ably, or Server-Sent Events backed by Postgres LISTEN/NOTIFY. Data lives in Neon serverless PostgreSQL. The app has five modules: Connect, Move &amp; Coach, Sanctuary, Posture &amp; Gaze Guard and UrgeSurfer. <a href="https://github.com/f20221354/togetherfit#readme" target="_blank" rel="noopener">Read the full README ↗</a></p>
         </details>
-        </div>
       </div>
     </article>
   </section>
@@ -157,33 +128,50 @@
       <h2 id="more-h">More work</h2>
     </div>
     <div class="grid2">
-      <article class="card">
+      <article class="card mini">
         <img class="thumb" src="img/mosaic-audit.jpg" width="1120" height="560" alt="The invoice audit dashboard showing total recoverable overcharge and findings by category" loading="lazy">
-        <p class="label">Data audit · Sept – Oct 2026</p>
-        <h3>Mosaic Wellness Invoice Audit</h3>
-        <p>An audit engine that checks every invoice against the contracted rate card and GST rules, with a dashboard where every figure traces back to the raw invoice.</p>
-        <ul class="metrics">
-          <li><b>508</b> invoices audited (1,811 line items, 15 vendors)</li>
-          <li><b>6</b> audit rules, from duplicate billing to GST mismatch</li>
-          <li><b>₹1.75 Cr+</b> recoverable overcharges found</li>
-        </ul>
-        <div class="row">
-          <a class="more" href="https://mosaic-finance-audit.vercel.app/" target="_blank" rel="noopener">Open dashboard <span aria-hidden="true">↗</span></a>
-          <a class="more" href="https://github.com/f20221354/mosaic-finance-audit" target="_blank" rel="noopener">Code <span aria-hidden="true">↗</span></a>
+        <div class="mini-body">
+          <p class="eyebrow">Data audit · Sept – Oct 2026</p>
+          <h3>Mosaic Wellness Invoice Audit</h3>
+          <p>An audit engine that checks <b>508 invoices</b> (1,811 line items from 15 vendors) against the contracted rate card and GST rules using <b>6 audit rules</b>, from duplicate billing to GST mismatch. It found <b>₹1.75 Cr+ in recoverable overcharges</b>, and the live dashboard traces every figure back to the raw invoice so the findings can be used in vendor price talks.</p>
+          <div class="links-row">
+            <a href="https://mosaic-finance-audit.vercel.app/" target="_blank" rel="noopener">Open dashboard ↗</a>
+            <a href="https://github.com/f20221354/mosaic-finance-audit" target="_blank" rel="noopener">Code ↗</a>
+          </div>
         </div>
       </article>
-      <article class="card">
-        <p class="label">Product case study · Oct – Nov 2025</p>
-        <h3>Habit-Forming Productivity MVP</h3>
-        <p>A behaviour-led product study: research first, then a ranked feature set and a go-to-market plan.</p>
-        <ul class="metrics">
-          <li><b>20</b> user interviews, a <b>250</b>-response survey and a two-week diary study</li>
-          <li><b>Top 3 of 12+</b> features chosen by Impact × Retention × Effort</li>
-          <li><b>₹1 Cr</b> modelled year-one revenue (50K sign-ups at ₹199/month)</li>
-        </ul>
-        <div class="row">
-          <a class="more" href="https://github.com/f20221354/Behaviour-Led-Product-Case-Study-Habit-Forming-Productivity-MVP" target="_blank" rel="noopener">Read the case study <span aria-hidden="true">↗</span></a>
+      <article class="card mini">
+        <div class="mini-cover" aria-hidden="true"><span>Impact × Retention × Effort</span></div>
+        <div class="mini-body">
+          <p class="eyebrow">Product case study · Oct – Nov 2025</p>
+          <h3>Habit-Forming Productivity MVP</h3>
+          <p>A behaviour-led product study built on <b>20 user interviews</b>, a <b>250-response survey</b> and a two-week diary study. I ranked <b>12+ features</b> by Impact × Retention × Effort to pick the top 3, modelled <b>₹1 Cr in year-one revenue</b> from 50K sign-ups at ₹199 a month, and planned a go-to-market through creator partnerships and Reddit.</p>
+          <div class="links-row">
+            <a href="https://github.com/f20221354/Behaviour-Led-Product-Case-Study-Habit-Forming-Productivity-MVP" target="_blank" rel="noopener">Read the case study ↗</a>
+          </div>
         </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- AI AGENTS AT APOLLO -->
+  <section id="agents" aria-labelledby="agents-h">
+    <div class="sec-head">
+      <h2 id="agents-h">AI agents at Apollo 24|7</h2>
+      <p class="sec-sub">Data Scientist Intern · Jul – Oct 2026 · internal tools, so there's no public demo.</p>
+    </div>
+    <div class="grid2">
+      <article class="card agent">
+        <p class="eyebrow">Production RAG assistant</p>
+        <h3>PharmaBot</h3>
+        <p>PharmaBot is a Slack assistant for the nutraceutical and pharmaceutical research team. It answers the team's questions with retrieval through LangChain over an AWS OpenSearch k-NN vector index, with prompt engineering to keep hallucinations down. It also reads a live BigQuery status table, so anyone in the channel can get a project's latest status and next steps even when the owner is away. Because it lives in Slack, the team didn't need to learn a new app.</p>
+        <p class="tags"><span>LangChain</span><span>AWS OpenSearch k-NN</span><span>Embeddings</span><span>BigQuery</span><span>Slack</span></p>
+      </article>
+      <article class="card agent">
+        <p class="eyebrow">Tool-calling agent</p>
+        <h3>Funnel questions in plain English</h3>
+        <p>A LangGraph agent that answers natural-language questions on the BigQuery funnel data, replacing manual SQL. LangGraph runs the agent loop and LangChain tool-calling lets it query BigQuery directly, so the team can ask a question in plain English instead of writing a query.</p>
+        <p class="tags"><span>LangGraph</span><span>LangChain tool-calling</span><span>BigQuery</span></p>
       </article>
     </div>
   </section>
@@ -193,44 +181,43 @@
     <div class="sec-head">
       <h2 id="exp-h">Experience</h2>
     </div>
-    <ol class="timeline">
-      <li>
-        <p class="when">Jul – Oct 2026</p>
+    <div class="card list">
+      <article class="role">
+        <div class="logo" aria-hidden="true">A</div>
         <div>
-          <h3>Data Scientist Intern · Apollo 24|7</h3>
-          <p class="sub">Vitamins &amp; Nutraceuticals, Data Science team · New Delhi</p>
-          <ul>
-            <li>Built PharmaBot and the LangGraph funnel agent (<a href="#agents">details above</a>)</li>
-            <li>Automated a daily-refreshed search-to-payment funnel over <b>10M+ CleverTap events</b> in BigQuery, with a Power BI dashboard</li>
-            <li>Built a 3-tier pipeline (weighted scoring, K-Means, cluster-aware RFM) across <b>4.2M customers</b> to find likely buyers for product launches</li>
-          </ul>
+          <h3>Data Scientist Intern</h3>
+          <p class="org">Apollo 24|7 · Vitamins &amp; Nutraceuticals, Data Science team</p>
+          <p class="when">Jul – Oct 2026 · New Delhi</p>
+          <p>Besides PharmaBot and the LangGraph funnel agent described <a href="#agents">above</a>, I automated a daily-refreshed search-to-payment funnel over <b>10M+ CleverTap events</b> in BigQuery with a Power BI dashboard on top. I also built a 3-tier pipeline of weighted scoring, K-Means and cluster-aware RFM across <b>4.2M customers</b> to find the people most likely to buy at product launches.</p>
         </div>
-      </li>
-      <li>
-        <p class="when">Aug – Dec 2025</p>
+      </article>
+      <article class="role">
+        <div class="logo" aria-hidden="true">I</div>
         <div>
-          <h3>Product Analyst Intern · InMobi</h3>
-          <p class="sub">Product team, Web &amp; CTV · Bangalore</p>
-          <ul>
-            <li>Built an In-Banner Video insight framework that cut troubleshooting time by <b>85%</b> for global teams</li>
-            <li>Found revenue leakage through recommendation test analysis, recovering <b>70%</b> of daily revenue return, valued at <b>$100K</b></li>
-            <li>Grew incremental revenue from <b>$100K to $200K in 4 months</b> by scaling top publishers and advertisers through cohort analysis</li>
-          </ul>
+          <h3>Product Analyst Intern</h3>
+          <p class="org">InMobi · Product team, Web &amp; CTV</p>
+          <p class="when">Aug – Dec 2025 · Bangalore</p>
+          <p>I built an In-Banner Video insight framework that cut troubleshooting time by <b>85%</b> for global teams. Recommendation test analysis uncovered revenue leakage and recovered <b>70% of daily revenue return</b>, valued at <b>$100K</b>, and cohort analysis of the best publishers and advertisers grew incremental revenue from <b>$100K to $200K in 4 months</b>.</p>
         </div>
-      </li>
-      <li>
-        <p class="when">Dec 2024 – Feb 2025</p>
+      </article>
+      <article class="role">
+        <div class="logo" aria-hidden="true">D</div>
         <div>
-          <h3>Risk Analyst Intern · Darashaw &amp; Co.</h3>
-          <p class="sub">Retirement Benefit Investment Management · New Delhi</p>
-          <ul>
-            <li>Analysed risk and fund data for <b>50+ users</b>, improving investment decision outcomes by <b>20%</b></li>
-            <li>Led SEBI-compliant client risk profiling for the PMS team, helping onboard <b>20+ clients</b> worth <b>₹10L</b> in management fees</li>
-          </ul>
+          <h3>Risk Analyst Intern</h3>
+          <p class="org">Darashaw &amp; Co. · Retirement Benefit Investment Management</p>
+          <p class="when">Dec 2024 – Feb 2025 · New Delhi</p>
+          <p>I analysed risk and fund data for <b>50+ users</b>, improving investment decision outcomes by <b>20%</b>, and led SEBI-compliant client risk profiling for the PMS team, which helped onboard <b>20+ clients</b> worth <b>₹10L</b> in management fees.</p>
         </div>
-      </li>
-    </ol>
-    <p class="edu"><span class="label">Education</span> <b>BITS Pilani, Pilani Campus</b> · B.E. Chemical Engineering, Minor in Finance · 2022 – 2026</p>
+      </article>
+      <article class="role">
+        <div class="logo edu" aria-hidden="true">B</div>
+        <div>
+          <h3>B.E. Chemical Engineering, Minor in Finance</h3>
+          <p class="org">BITS Pilani, Pilani Campus</p>
+          <p class="when">2022 – 2026</p>
+        </div>
+      </article>
+    </div>
   </section>
 
   <!-- SKILLS -->
@@ -238,18 +225,18 @@
     <div class="sec-head">
       <h2 id="skills-h">Skills</h2>
     </div>
-    <dl class="skills">
-      <div><dt>AI / ML</dt><dd>RAG, LangChain, LangGraph, tool-calling, agentic AI, prompt engineering, vector search (AWS OpenSearch k-NN), embeddings, K-Means, supervised and unsupervised learning</dd></div>
-      <div><dt>Languages</dt><dd>Python, SQL, JavaScript, TypeScript</dd></div>
-      <div><dt>Web &amp; backend</dt><dd>Next.js, React, Node.js, Three.js, Colyseus, WebSockets, WebRTC, PostgreSQL, Playwright</dd></div>
-      <div><dt>Data &amp; cloud</dt><dd>BigQuery, AWS OpenSearch, Power BI, Pandas, NumPy, Scikit-Learn, Vercel, Render</dd></div>
-    </dl>
+    <div class="card skills">
+      <div><h3>AI / ML</h3><p class="tags"><span>RAG</span><span>LangChain</span><span>LangGraph</span><span>Tool-calling</span><span>Agentic AI</span><span>Prompt engineering</span><span>AWS OpenSearch k-NN</span><span>Embeddings</span><span>K-Means</span><span>Supervised &amp; unsupervised learning</span></p></div>
+      <div><h3>Languages</h3><p class="tags"><span>Python</span><span>SQL</span><span>JavaScript</span><span>TypeScript</span></p></div>
+      <div><h3>Web &amp; backend</h3><p class="tags"><span>Next.js</span><span>React</span><span>Node.js</span><span>Three.js</span><span>Colyseus</span><span>WebSockets</span><span>WebRTC</span><span>PostgreSQL</span><span>Playwright</span></p></div>
+      <div><h3>Data &amp; cloud</h3><p class="tags"><span>BigQuery</span><span>AWS OpenSearch</span><span>Power BI</span><span>Pandas</span><span>NumPy</span><span>Scikit-Learn</span><span>Vercel</span><span>Render</span></p></div>
+    </div>
   </section>
 
   <!-- CONTACT -->
-  <section id="contact" class="contact" aria-labelledby="contact-h">
+  <section id="contact" class="card contact" aria-labelledby="contact-h">
     <h2 id="contact-h">Let's build something.</h2>
-    <p>I'm looking for AI engineering and forward deployed roles where I get to work with customers and ship.</p>
+    <p>I'm looking for AI engineering and forward deployed roles where I get to work with customers and ship. The fastest way to reach me is email.</p>
     <div class="actions center">
       <a class="btn primary" href="mailto:email.mirnal.gupta@gmail.com">Email me</a>
       <a class="btn" href="https://www.linkedin.com/in/mirnal-gupta-274062362" target="_blank" rel="noopener">LinkedIn</a>
@@ -259,5 +246,16 @@
 </main>
 
 <footer>© 2026 Mirnal Gupta · Hand-written HTML and CSS, hosted on Vercel</footer>
+
+<script>
+  // Highlight the nav link for the section on screen.
+  const links = [...document.querySelectorAll('.nav nav a')];
+  const watch = new IntersectionObserver((entries) => {
+    for (const e of entries) if (e.isIntersecting) {
+      links.forEach((a) => a.classList.toggle('on', a.getAttribute('href') === '#' + e.target.id));
+    }
+  }, { rootMargin: '-40% 0px -55% 0px' });
+  links.forEach((a) => { const s = document.querySelector(a.getAttribute('href')); if (s) watch.observe(s); });
+</script>
 </body>
 </html>
